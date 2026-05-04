@@ -2,7 +2,7 @@
 
 Multi-agent system that plans, writes, and edits blog posts and social media content for the fictional brand **Nexora** — an AI-powered project management platform for software teams.
 
-Built with **LangGraph**, **LangChain Anthropic**, **FAISS RAG**, and **Langfuse** monitoring.
+Built with **LangGraph**, **LangChain OpenAI**, **FAISS RAG**, and **Langfuse** monitoring.
 
 ---
 
