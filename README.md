@@ -181,16 +181,19 @@ Edit `.env`:
 
 ```env
 # Required
-ANTHROPIC_API_KEY=sk-ant-...
+OPENAI_API_KEY=sk-...
+OPENAI_MODEL=gpt-4o          # default model for agents
+OPENAI_JUDGE_MODEL=gpt-4o-mini   # default model for LLM-as-a-Judge tests
 
-# Optional — enables Langfuse monitoring dashboard
+
+# Langfuse monitoring dashboard
 LANGFUSE_PUBLIC_KEY=pk-lf-...
 LANGFUSE_SECRET_KEY=sk-lf-...
 LANGFUSE_HOST=https://cloud.langfuse.com
 ```
 
-Get your Anthropic key at [console.anthropic.com](https://console.anthropic.com).
-Get your Langfuse keys at [cloud.langfuse.com](https://cloud.langfuse.com) (free tier available).
+Get your OpenAI key at [platform.openai.com](https://platform.openai.com).
+Get your Langfuse keys at [cloud.langfuse.com](https://cloud.langfuse.com)
 
 ---
 
